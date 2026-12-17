@@ -1,0 +1,47 @@
+# Local configuration and credentials
+.env*
+*.env
+*.env.*
+/*.json
+google-service-account*.json
+service-account*.json
+credentials*.json
+client_secret*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments and caches
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Bot state, reports, and local documents
+.telegram_*.json
+/.zu_exports/
+/.ca_exports/
+misp_snapshot*.json
+trellix_snapshot*.json
+/reports/*
+!/reports/.gitkeep
+/files/*
+!/files/.gitkeep
+/instructions/
+/screenshots_for_reports/
+/*.xlsx
+/*.xlsm
+/*.xls
+/*.csv
+/*.docx
+/*.pdf
+.~lock.*
+~$*
+*.log
+
+# Standalone report tool, outside the Telegram bot project
+/report.py
